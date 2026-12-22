@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-88%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 移动端 HR 管理面板——覆盖员工管理、考勤与请假、薪酬、AI 助手等 HR 场景的移动端仪表盘原型，基于 React 19 + Vite 8 + Tailwind CSS 4 + shadcn/radix-ui（Figma Make 导出工程），由 **YYC³ Team** · YYC³ (YanYuCloudCube™) 开发。
 
