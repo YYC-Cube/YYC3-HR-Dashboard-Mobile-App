@@ -5,5 +5,11 @@
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 移动端 HR 管理面板",
+  "description": "面向移动端的 HR 管理面板，覆盖考勤、休假、薪酬与员工服务。",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
